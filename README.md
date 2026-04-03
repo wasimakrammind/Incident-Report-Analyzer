@@ -72,13 +72,17 @@ venv\Scripts\python.exe -m spacy download en_core_web_sm
 
 ## Step 4 — Add Your Datasets
 
-| Modality | Where to put it | Dataset source |
-|----------|----------------|----------------|
-| Audio    | `data/audio/`  | Kaggle — 911 Calls + Wav2Vec2 notebook |
-| PDF      | `data/pdfs/`   | MuckRock — Arkansas PD 1033 Training Plan |
-| Images   | `data/images/` | Roboflow — Fire Detection dataset (YOLOv8 format) |
-| Video    | `data/video/`  | CAVIAR CCTV — Fight/Collapse .mpg clips |
-| Text     | `data/text/`   | Kaggle — CrimeReport dataset |
+Create a `data/` folder and download the datasets into the corresponding subfolders:
+
+| Modality | Folder | Dataset | Download Link |
+|----------|--------|---------|---------------|
+| Audio | `data/audio/` | 911 Calls + Wav2Vec2 | [kaggle.com/code/stpeteishii/911-calls-wav2vec2](https://www.kaggle.com/code/stpeteishii/911-calls-wav2vec2) |
+| PDF | `data/pdfs/` | Arkansas PD 1033 Training Plan | [muckrock.com — Arkansas Police PDF](https://www.muckrock.com/foi/arkansas-combest-police-department-1033-training-plan-proposals/) |
+| Images | `data/images/` | Roboflow Fire Detection (YOLOv8) | [universe.roboflow.com/fire-detection](https://universe.roboflow.com/search?q=fire+detection) |
+| Video | `data/video/` | CAVIAR CCTV — Fight/Collapse clips | [homepages.inf.ed.ac.uk/rbf/CAVIARDATA1](http://homepages.inf.ed.ac.uk/rbf/CAVIARDATA1/) |
+| Text | `data/text/` | CrimeReport Tweets | [kaggle.com/datasets/cameliasiadat/crimereport](https://www.kaggle.com/datasets/cameliasiadat/crimereport) |
+
+> **Note:** The `data/` folder is excluded from GitHub due to large file sizes (3500+ images, 200+ audio files, video clips). However, all **pre-generated output CSVs are already included** in the `outputs/` folder, so you can review results, run the integration, and launch the dashboard without downloading any datasets.
 
 ---
 
@@ -98,19 +102,7 @@ Each script reads from `data/` and writes a CSV to `outputs/`.
 
 ---
 
-## Step 6 — (Optional) Generate Sample Data
-
-If you don't have all datasets yet and want to test the full pipeline, run:
-
-```
-venv\Scripts\python.exe generate_sample_data.py
-```
-
-This creates realistic sample CSVs for all 5 modalities in `outputs/`.
-
----
-
-## Step 7 — Run Integration
+## Step 6 — Run Integration
 
 Merges all 5 output CSVs into one final incident report:
 
@@ -167,13 +159,13 @@ Output: `outputs/Text_Analyst_Report.docx`
 
 ## Datasets
 
-| Student | Dataset | Link |
-|---------|---------|------|
-| Student 1 — Audio   | 911 Calls + Wav2Vec2 | kaggle.com/code/stpeteishii/911-calls-wav2vec2 |
-| Student 2 — PDF     | Arkansas PD 1033 Plan | muckrock.com |
-| Student 3 — Images  | Roboflow Fire Detection | universe.roboflow.com |
-| Student 4 — Video   | CAVIAR CCTV Dataset | homepages.inf.ed.ac.uk/rbf/CAVIARDATA1 |
-| Student 5 — Text    | CrimeReport Tweets | kaggle.com/datasets/cameliasiadat/crimereport |
+| Student | Dataset | Download Link |
+|---------|---------|---------------|
+| Student 1 — Audio | 911 Calls + Wav2Vec2 | [kaggle.com/code/stpeteishii/911-calls-wav2vec2](https://www.kaggle.com/code/stpeteishii/911-calls-wav2vec2) |
+| Student 2 — PDF | Arkansas PD 1033 Plan | [muckrock.com — Arkansas Police PDF](https://www.muckrock.com/foi/arkansas-combest-police-department-1033-training-plan-proposals/) |
+| Student 3 — Images | Roboflow Fire Detection | [universe.roboflow.com/fire-detection](https://universe.roboflow.com/search?q=fire+detection) |
+| Student 4 — Video | CAVIAR CCTV Dataset | [homepages.inf.ed.ac.uk/rbf/CAVIARDATA1](http://homepages.inf.ed.ac.uk/rbf/CAVIARDATA1/) |
+| Student 5 — Text | CrimeReport Tweets | [kaggle.com/datasets/cameliasiadat/crimereport](https://www.kaggle.com/datasets/cameliasiadat/crimereport) |
 
 ---
 
