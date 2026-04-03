@@ -1,0 +1,81 @@
+Incident_ID,Audio_Event,Audio_Location,Audio_Sentiment,Audio_Urgency_Score,PDF_Doc_Type,PDF_Date,PDF_Department,Image_Scene,Image_Objects,Image_Confidence,Video_Event,Video_Persons,Video_Confidence,Text_Crime_Type,Text_Location,Text_Sentiment,Text_Topic,Text_Severity,Final_Severity
+INC_001,Building Fire / Trapped Persons,Downtown Ave,Distressed,0.91,1033 Training Proposal,2015-04-10,Arkansas PD,Fire Scene,"fire, smoke",0.94,Multiple Persons Detected,2.0,0.88,Public Disturbance,"Hoover, AL",Negative,Public Disturbance,Medium,High
+INC_002,Road Accident,Highway 59,Distressed,0.85,Training Plan,2015-03-22,Pulaski County SO,Fire Scene,"fire, smoke, person",0.91,Person Detected,2.0,0.865,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,High
+INC_003,Robbery / Break-in,Oak Street,Distressed,0.78,Incident Report,2015-02-14,Benton County PD,Fire Scene,smoke,0.87,Vehicle Movement,3.0,0.825,Public Disturbance,Chicago,Negative,Public Disturbance,Medium,High
+INC_004,Assault / Weapon Threat,Main Street Mall,Distressed,0.93,Use of Force Report,2015-01-30,Fayetteville PD,Vehicle Incident,"car, truck",0.82,Person Detected,2.0,0.895,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,High
+INC_005,Gas Leak / Hazard,School Road,Distressed,0.8,,,,Fire Scene,"fire, smoke, car",0.96,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,High
+INC_006,Medical Emergency,City Park,Distressed,0.88,,,,Public Disturbance / Person Involved,person,0.78,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,High
+INC_007,Public Fight / Assault,Fifth Avenue,Distressed,0.76,,,,Fire Scene,"fire, smoke",0.9,,,,Robbery/Theft,Unknown,Negative,Robbery/Theft,Medium,High
+INC_008,Vehicle Theft,Station Parking,Calm,0.55,,,,Vehicle Incident,"car, person",0.75,,,,Public Disturbance,Pakistan,Negative,Public Disturbance,Medium,Medium
+INC_009,Suspicious Package,Bus Stop Central,Distressed,0.82,,,,Fire Scene,fire,0.88,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,High
+INC_010,Missing Person / Child,Riverside Playground,Distressed,0.95,,,,Fire Scene,"fire, smoke, person",0.93,,,,Public Disturbance,Baltimore,Positive,Public Disturbance,Low,High
+INC_011,,,,,,,,,,,,,,Public Disturbance,Redbridge,Negative,Public Disturbance,Medium,Low
+INC_012,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_013,,,,,,,,,,,,,,Missing Person,Unknown,Positive,Missing Person,Low,Low
+INC_014,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_015,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_016,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_017,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_018,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_019,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_020,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_021,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_022,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_023,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_024,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_025,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_026,,,,,,,,,,,,,,Robbery/Theft,Delhi,Negative,Robbery/Theft,Medium,Low
+INC_027,,,,,,,,,,,,,,Public Disturbance,Mumbai,Negative,Public Disturbance,Medium,Low
+INC_028,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_029,,,,,,,,,,,,,,Missing Person,Unknown,Negative,Missing Person,High,Medium
+INC_030,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_031,,,,,,,,,,,,,,Fire,Unknown,Negative,Fire,High,Medium
+INC_032,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_033,,,,,,,,,,,,,,Missing Person,Onitsha,Negative,Missing Person,High,Medium
+INC_034,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_035,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_036,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_037,,,,,,,,,,,,,,Public Disturbance,Petaluma,Negative,Public Disturbance,Medium,Low
+INC_038,,,,,,,,,,,,,,Public Disturbance,Bay Area,Negative,Public Disturbance,Medium,Low
+INC_039,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_040,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_041,,,,,,,,,,,,,,Public Disturbance,St. Louis County,Positive,Public Disturbance,Low,Low
+INC_042,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_043,,,,,,,,,,,,,,Assault,Unknown,Negative,Assault,High,Medium
+INC_044,,,,,,,,,,,,,,Assault,Delhi,Negative,Assault,High,Medium
+INC_045,,,,,,,,,,,,,,Public Disturbance,Pontchartrain Park,Positive,Public Disturbance,Low,Low
+INC_046,,,,,,,,,,,,,,Assault,Delhi,Negative,Assault,High,Medium
+INC_047,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_048,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_049,,,,,,,,,,,,,,Public Disturbance,Petaluma,Negative,Public Disturbance,Medium,Low
+INC_050,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_051,,,,,,,,,,,,,,Public Disturbance,Petaluma,Negative,Public Disturbance,Medium,Low
+INC_052,,,,,,,,,,,,,,Public Disturbance,Pontchartrain Park,Negative,Public Disturbance,Medium,Low
+INC_053,,,,,,,,,,,,,,Public Disturbance,Detroit,Negative,Public Disturbance,Medium,Low
+INC_054,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_055,,,,,,,,,,,,,,Robbery/Theft,Unknown,Negative,Robbery/Theft,Medium,Low
+INC_056,,,,,,,,,,,,,,Robbery/Theft,Unknown,Negative,Robbery/Theft,Medium,Low
+INC_057,,,,,,,,,,,,,,Public Disturbance,Lincolnshire,Positive,Public Disturbance,Low,Low
+INC_058,,,,,,,,,,,,,,Public Disturbance,Petaluma,Negative,Public Disturbance,Medium,Low
+INC_059,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_060,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_061,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_062,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_063,,,,,,,,,,,,,,Missing Person,Unknown,Positive,Missing Person,Low,Low
+INC_064,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_065,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_066,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_067,,,,,,,,,,,,,,Public Disturbance,Pontchartrain Park,Negative,Public Disturbance,Medium,Low
+INC_068,,,,,,,,,,,,,,Public Disturbance,Pontchartrain Park,Negative,Public Disturbance,Medium,Low
+INC_069,,,,,,,,,,,,,,Public Disturbance,Pontchartrain Park,Negative,Public Disturbance,Medium,Low
+INC_070,,,,,,,,,,,,,,Public Disturbance,Unknown,Positive,Public Disturbance,Low,Low
+INC_071,,,,,,,,,,,,,,Public Disturbance,Simi Valley,Negative,Public Disturbance,Medium,Low
+INC_072,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_073,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_074,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_075,,,,,,,,,,,,,,Missing Person,Unknown,Negative,Missing Person,High,Medium
+INC_076,,,,,,,,,,,,,,Public Disturbance,Pontchartrain Park,Negative,Public Disturbance,Medium,Low
+INC_077,,,,,,,,,,,,,,Public Disturbance,Springfield,Positive,Public Disturbance,Low,Low
+INC_078,,,,,,,,,,,,,,Public Disturbance,Unknown,Negative,Public Disturbance,Medium,Low
+INC_079,,,,,,,,,,,,,,Public Disturbance,Delhi,Negative,Public Disturbance,Medium,Low
+INC_080,,,,,,,,,,,,,,Public Disturbance,"West Yorkshire, WEST Yorkshire",Negative,Public Disturbance,Medium,Low

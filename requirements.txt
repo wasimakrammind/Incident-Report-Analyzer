@@ -1,0 +1,32 @@
+# main dependencies for the project
+# install with: pip install -r requirements.txt
+
+openai-whisper
+torch
+torchaudio
+transformers
+spacy
+nltk
+
+# pdf stuff
+pymupdf
+pdfplumber
+pytesseract
+Pillow
+
+# image / video
+ultralytics
+opencv-python
+moviepy
+imageio
+
+# general
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+
+# dashboard (bonus)
+streamlit

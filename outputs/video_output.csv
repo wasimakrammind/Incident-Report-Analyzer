@@ -1,0 +1,11 @@
+Clip_ID,Timestamp,Frame_ID,Event_Detected,Objects,Persons_Count,Confidence
+CLIP_01,00:00:12,FRM_0012,Person Detected,person,1,0.88
+CLIP_01,00:00:42,FRM_0042,Multiple Persons Detected,person,2,0.85
+CLIP_01,00:01:10,FRM_0070,Multiple Persons Detected,person,2,0.91
+CLIP_02,00:00:08,FRM_0008,Person Detected,person,1,0.83
+CLIP_02,00:00:36,FRM_0036,Multiple Persons Detected,person,2,0.9
+CLIP_03,00:00:15,FRM_0015,Vehicle Movement,car,0,0.79
+CLIP_03,00:00:45,FRM_0045,Multiple Persons Detected,person,3,0.86
+CLIP_04,00:00:20,FRM_0020,Person Detected,person,1,0.92
+CLIP_04,00:00:50,FRM_0050,Multiple Persons Detected,person,2,0.87
+CLIP_04,00:01:20,FRM_0080,No Activity,None,0,0.6

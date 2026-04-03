@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Raw datasets (too large for GitHub)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+~WRL*.tmp

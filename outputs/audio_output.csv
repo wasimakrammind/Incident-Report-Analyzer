@@ -1,0 +1,11 @@
+Call_ID,Filename,Transcript,Extracted_Event,Location,Persons,Sentiment,Urgency_Score
+C001,call_001.wav,"There is a fire, people are trapped on second floor, please send help now",Building Fire / Trapped Persons,Downtown Ave,Unknown,Distressed,0.91
+C002,call_002.wav,"There has been a car accident on the highway, two vehicles involved, one person unconscious",Road Accident,Highway 59,Unknown,Distressed,0.85
+C003,call_003.wav,"Someone just broke into my neighbour house, I can see them running away with bags",Robbery / Break-in,Oak Street,Unknown,Distressed,0.78
+C004,call_004.wav,A man is threatening people outside the shopping centre with a knife,Assault / Weapon Threat,Main Street Mall,Unknown,Distressed,0.93
+C005,call_005.wav,"There is a gas leak smell near the school building, kids are being evacuated",Gas Leak / Hazard,School Road,Students,Distressed,0.8
+C006,call_006.wav,"A woman collapsed on the street near the park, she is not responding",Medical Emergency,City Park,Unknown Female,Distressed,0.88
+C007,call_007.wav,"Two men are fighting outside the bar on Fifth Avenue, one is bleeding",Public Fight / Assault,Fifth Avenue,Unknown,Distressed,0.76
+C008,call_008.wav,My car has been stolen from the parking lot near the station,Vehicle Theft,Station Parking,Unknown,Calm,0.55
+C009,call_009.wav,There is a suspicious package left unattended near the bus stop,Suspicious Package,Bus Stop Central,None,Distressed,0.82
+C010,call_010.wav,"A child is missing from the playground, last seen wearing a red jacket",Missing Person / Child,Riverside Playground,Child,Distressed,0.95

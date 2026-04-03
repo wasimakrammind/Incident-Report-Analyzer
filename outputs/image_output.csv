@@ -1,0 +1,11 @@
+Image_ID,Filename,Scene_Type,Objects_Detected,Object_Count,Text_Extracted,Confidence_Score
+IMG_001,fire_001.jpg,Fire Scene,"fire, smoke",3,None,0.94
+IMG_002,fire_002.jpg,Fire Scene,"fire, smoke, person",4,None,0.91
+IMG_003,fire_003.jpg,Fire Scene,smoke,1,None,0.87
+IMG_004,fire_004.jpg,Vehicle Incident,"car, truck",2,ABC 1234,0.82
+IMG_005,fire_005.jpg,Fire Scene,"fire, smoke, car",5,None,0.96
+IMG_006,fire_006.jpg,Public Disturbance / Person Involved,person,3,STOP,0.78
+IMG_007,fire_007.jpg,Fire Scene,"fire, smoke",2,None,0.9
+IMG_008,fire_008.jpg,Vehicle Incident,"car, person",4,None,0.75
+IMG_009,fire_009.jpg,Fire Scene,fire,1,None,0.88
+IMG_010,fire_010.jpg,Fire Scene,"fire, smoke, person",6,None,0.93
