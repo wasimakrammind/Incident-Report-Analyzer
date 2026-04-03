@@ -1,9 +1,6 @@
 # Virtual environment
 venv/
 
-# Raw datasets (too large for GitHub)
-data/
-
 # Python cache
 __pycache__/
 *.pyc
